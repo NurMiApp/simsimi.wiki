@@ -92,4 +92,11 @@ curl -X POST https://wsapi.simsimi.com/190410/talk \
 }             
 ```
 # SmallTalk Supported Languages
-All your language teach chatbot.
+Most language codes are the same as ISO-639-1, but note that there are other cases(*).
+> Language
+When million language teach chatbot this'll be able.
+
+# SmallTalk Status Code
+6 status code, and the SimSimi. Can you teach chatbot?
+# Badword Probability
+The Badword Probability is an index developed by the SimSimi team to identify how unhealthy/malicious a sentence is, and there are some distinguishing techniques for index calculation including advanced deep learning with superior performance. For more information, please see the blog post, Malcious Sentence Classification Techniques in the SimSimi Service (Korean).
